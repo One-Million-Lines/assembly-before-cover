@@ -1,0 +1,87 @@
+{
+  "version": "enclosure-fixture-v2",
+  "variants": {
+    "standard": [
+      {
+        "slot_id": "J1",
+        "roi": [
+          65,
+          104,
+          112,
+          112
+        ],
+        "component": "connector",
+        "angle": 0,
+        "angle_tolerance": 10,
+        "min_confidence": 0.8
+      },
+      {
+        "slot_id": "K1",
+        "roi": [
+          223,
+          104,
+          112,
+          112
+        ],
+        "component": "relay",
+        "angle": 0,
+        "angle_tolerance": 10,
+        "min_confidence": 0.8
+      },
+      {
+        "slot_id": "F1",
+        "roi": [
+          381,
+          104,
+          112,
+          112
+        ],
+        "component": null,
+        "angle": 0,
+        "angle_tolerance": 10,
+        "min_confidence": 0.8
+      }
+    ],
+    "fused": [
+      {
+        "slot_id": "J1",
+        "roi": [
+          65,
+          104,
+          112,
+          112
+        ],
+        "component": "connector",
+        "angle": 0,
+        "angle_tolerance": 10,
+        "min_confidence": 0.8
+      },
+      {
+        "slot_id": "K1",
+        "roi": [
+          223,
+          104,
+          112,
+          112
+        ],
+        "component": "relay",
+        "angle": 0,
+        "angle_tolerance": 10,
+        "min_confidence": 0.8
+      },
+      {
+        "slot_id": "F1",
+        "roi": [
+          381,
+          104,
+          112,
+          112
+        ],
+        "component": "fuse",
+        "angle": 0,
+        "angle_tolerance": 10,
+        "min_confidence": 0.8
+      }
+    ]
+  }
+}

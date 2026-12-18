@@ -1,0 +1,7 @@
+{
+  "min_similarity": 0.8,
+  "min_margin": 0.07,
+  "empty_variance": 6,
+  "empty_mean": 44,
+  "empty_tolerance": 10
+}

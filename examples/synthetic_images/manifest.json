@@ -1,0 +1,44 @@
+[
+  {
+    "inspection_id": "correct-standard",
+    "part_id": "ENC-correct-standard",
+    "variant": "standard",
+    "image_path": "correct-standard.png",
+    "expected_decision": "PASS"
+  },
+  {
+    "inspection_id": "missing-relay",
+    "part_id": "ENC-missing-relay",
+    "variant": "standard",
+    "image_path": "missing-relay.png",
+    "expected_decision": "REJECT"
+  },
+  {
+    "inspection_id": "reversed-connector",
+    "part_id": "ENC-reversed-connector",
+    "variant": "standard",
+    "image_path": "reversed-connector.png",
+    "expected_decision": "REJECT"
+  },
+  {
+    "inspection_id": "wrong-part",
+    "part_id": "ENC-wrong-part",
+    "variant": "standard",
+    "image_path": "wrong-part.png",
+    "expected_decision": "REJECT"
+  },
+  {
+    "inspection_id": "unexpected-fuse",
+    "part_id": "ENC-unexpected-fuse",
+    "variant": "standard",
+    "image_path": "unexpected-fuse.png",
+    "expected_decision": "REJECT"
+  },
+  {
+    "inspection_id": "correct-fused",
+    "part_id": "ENC-correct-fused",
+    "variant": "fused",
+    "image_path": "correct-fused.png",
+    "expected_decision": "PASS"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "component": "connector",
+    "angle": 0,
+    "image_path": "template-connector-0.png"
+  },
+  {
+    "component": "connector",
+    "angle": 180,
+    "image_path": "template-connector-180.png"
+  },
+  {
+    "component": "relay",
+    "angle": 0,
+    "image_path": "template-relay-0.png"
+  },
+  {
+    "component": "relay",
+    "angle": 180,
+    "image_path": "template-relay-180.png"
+  },
+  {
+    "component": "fuse",
+    "angle": 0,
+    "image_path": "template-fuse-0.png"
+  },
+  {
+    "component": "fuse",
+    "angle": 180,
+    "image_path": "template-fuse-180.png"
+  }
+]

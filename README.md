@@ -12,6 +12,7 @@ Product variants may require different parts. The same empty fixture slot can be
 
 ```bash
 python -m assembly_before_cover demo --out output/demo
+python -m pip install -r requirements-test.txt
 python -m unittest discover -s tests -v
 ```
 
@@ -49,6 +50,25 @@ flowchart LR
 ```
 
 The reference matcher assumes controlled image positioning, background, size, lighting and known orientation templates. Low similarity or ambiguous matching is represented as review. Unknown or overlapping detections do not silently pass. Validate image acquisition and camera health, e.g. with [Camera Shift Check](https://github.com/One-Million-Lines/camera-shift-check). The demo is an offline verification example, not a production machine control system.
+
+## Open control-enclosure image set
+
+| Correct standard | Missing relay | Reversed connector | Fused variant |
+| --- | --- | --- | --- |
+| ![Correct standard](examples/synthetic_images/correct-standard.png) | ![Missing relay](examples/synthetic_images/missing-relay.png) | ![Reversed connector](examples/synthetic_images/reversed-connector.png) | ![Fused variant](examples/synthetic_images/correct-fused.png) |
+
+Six controller enclosure captures and six component orientation templates provide fixed image regions with known recipes. The test matches actual PNGs, checking correct variant occupancy, missing and extra parts, incorrect component classes and a 180-degree connector reversal. This is controlled-geometry template matching.
+
+All images are deterministic, procedurally generated test fixtures with explicit expected results. They do not represent photographs of customer equipment. The images, manifest and generation script are committed to the repository.
+
+```bash
+python -m pip install -r requirements-test.txt
+python -m assembly_before_cover detect --manifest examples/synthetic_images/manifest.json --recipe examples/synthetic_images/recipe.json --templates examples/synthetic_images/templates.json --policy examples/synthetic_images/policy.json --out output/enclosure-observations.json
+python -m assembly_before_cover verify --recipe examples/synthetic_images/recipe.json --observations output/enclosure-observations.json --out output/enclosure-report
+python -m unittest discover -s tests -v
+```
+
+The source generator can be run with `python -m examples.generate_synthetic_images` from the repository root. Existing committed fixtures can be tested without regenerating them. See the manifest under `examples/synthetic_images/` for sample-level context and expected results.
 
 ## License
 
