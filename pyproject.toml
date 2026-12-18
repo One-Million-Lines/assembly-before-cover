@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "assembly-before-cover"
+version = "0.1.0"
+description = "Recipe-driven visual assembly verification"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "AI.DATA.VISION"}]
+dependencies = []
+
+[project.optional-dependencies]
+images = ["Pillow>=10"]
+
+[project.urls]
+Repository = "https://github.com/One-Million-Lines/assembly-before-cover"
+
+[project.scripts]
+assembly-before-cover = "assembly_before_cover.__main__:main"
+
+[tool.setuptools]
+packages = ["assembly_before_cover"]
